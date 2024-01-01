@@ -1,5 +1,6 @@
 Hello world in Rupture.
 The write() function can be used to log data on the console.
+
 RP_hello_world.py
 
 1. write('hello world')
