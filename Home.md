@@ -1,1 +1,1 @@
-Welcome to the Rupture wiki!
+Welcome to the Ruptured wiki!
