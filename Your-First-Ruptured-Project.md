@@ -1,4 +1,4 @@
-Hello world in Rupture.
+Hello world in Ruptured.
 The write() function can be used to log data on the console.
 
 RP_hello_world.py
